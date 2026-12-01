@@ -9,7 +9,7 @@ description = "Hardware design and software for modular, low-cost one-axis stage
 readme = { file = "README.md", content-type = "text/markdown" }
 license = { file = "LICENSE" }
 authors = [
-    { name = "Lars B. Rollik", email = "lars@rollik.me" },
+    { name = "Lars B. Rollik", email = "code@rollik.me" },
 ]
 requires-python = ">=3.11"
 dependencies = [
